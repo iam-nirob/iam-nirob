@@ -8,7 +8,7 @@
 
 ###
 
-- 🌱 I’m currently learning **RUST Programming**
+- 🌱 I’m currently learning **RUST Programming Language**
 
 - 💬 Ask me about **JavaScript, React**
 
