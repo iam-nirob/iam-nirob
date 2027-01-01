@@ -8,7 +8,7 @@
 
 ###
 
-- 🌱 I’m currently learning **Next JS, TypeScript**
+- 🌱 I’m currently learning **RUST Programming**
 
 - 💬 Ask me about **JavaScript, React**
 
